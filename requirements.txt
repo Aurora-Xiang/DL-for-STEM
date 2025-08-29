@@ -1,0 +1,13 @@
+torch
+torchvision
+opencv-python
+numpy
+scipy
+matplotlib
+Pillow
+imageio
+tqdm
+wandb
+tensorflow
+ipython
+scikit-image

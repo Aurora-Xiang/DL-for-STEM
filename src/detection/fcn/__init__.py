@@ -1,0 +1,1 @@
+from .fcn_model import FCNResNet50
